@@ -19,7 +19,7 @@ SERIES = {
         "lead": "A 20cm slim profile that disappears into the ceiling void. WiFi App, RS485 BMS, and UV-C sterilisation standard across the range.",
         "catalog": "catalogs/dba-utc-ultra-thin-ceiling.pdf",
         "config": [
-            "Auto pump drainage · 1.8 m head",
+            "Auto pump drainage · 1.4 m head",
             "UV-C sterilisation lamp",
             "Stainless steel mesh filter",
             "Cold-rolled steel casing",
@@ -41,7 +41,7 @@ SERIES = {
         "highlights": [
             ("⌖", "20cm Ultra-Slim", "Hidden ceiling install"),
             ("🌬", "Whole-House Coverage", "Ducted distribution"),
-            ("🔇", "Whisper Quiet", "39–50 dB(A)"),
+            ("🔇", "Whisper Quiet", "37–50 dB(A)"),
             ("🦠", "UV-C Sterilisation", "99.9% pathogen kill"),
             ("📱", "WiFi + BMS", "App and Modbus"),
             ("⚡", "Energy Saving", "Inverter compressor"),
@@ -266,6 +266,7 @@ PRODUCTS = [
     # ===== UTC SERIES =====
     {
         "slug": "dba-utc20", "model": "DBA-UTC20", "series": "UTC",
+        "catalog_url": "https://www.dba.sg/products/dba-utc20-ultra-thin-ceiling-dehumidifier",
         "image": "ceiling-dba-utc20-1.jpg",
         "image_alt": "ceiling-dba-utc20-2.jpg",
         "tagline": "20 L/day in 20 cm of plenum.",
@@ -286,17 +287,82 @@ PRODUCTS = [
             ("Rated Power", "196 W"),
             ("Max. Power", "300 W"),
             ("Voltage", "220–240V 50Hz"),
-            ("Drain Height", "1.8 m"),
+            ("Drain Height", "1.4 m"),
             ("Air Outlet/Inlet Flange", "⌀146 mm"),
             ("Refrigerant", "R134a / 0.23 kg"),
             ("Operating Temperature", "5 – 40°C"),
             ("Weight", "28 kg"),
-            ("Dimensions (L × W × H)", "865 × 376 × 200 mm"),
+            ("Dimensions (L × W × H)", "865 × 376 × 201 mm"),
         ],
         "use_cases": ["Studio apartments", "Walk-in closets", "Wine fridges", "Server cabinets", "Cigar humidors"],
     },
     {
+        "slug": "dba-utc22", "model": "DBA-UTC22", "series": "UTC",
+        "catalog_url": "https://www.dba.sg/products/dba-utc22-ultra-thin",
+        "image": "ceiling-dba-utc22-1.jpg",
+        "image_alt": "ceiling-dba-utc22-1.jpg",
+        "tagline": "22 L/day. 37 dB(A). Same 201 mm chassis.",
+        "intro": "The R290 sibling of the UTC20, in the same 865 × 376 × 201 mm chassis. Sized for studios, bedrooms, and small offices, and quieter at 37 dB(A).",
+        "key_stats": [
+            ("Capacity", "22 L/day"),
+            ("Coverage", "200 – 400 sq ft"),
+            ("Noise", "37 dB(A)"),
+            ("Weight", "27 kg"),
+        ],
+        "specs": [
+            ("Dehumidifying Capacity (30°C 80% RH)", "22 L/day"),
+            ("Dehumidifying Capacity (26.7°C 60% RH)", "11 L/day"),
+            ("Cover Area", "200 – 400 sq ft"),
+            ("Airflow", "220 CMH"),
+            ("Sound Pressure Level (3 m)", "37 dB(A)"),
+            ("Static Pressure", "80 Pa"),
+            ("Rated Power", "198 W"),
+            ("Max. Power", "330 W"),
+            ("Voltage", "220–240V 50Hz"),
+            ("Drain Height", "1.4 m"),
+            ("Air Outlet/Inlet Flange", "⌀146 mm"),
+            ("Refrigerant", "R290 / 0.1 kg"),
+            ("Operating Temperature", "5 – 40°C"),
+            ("Weight", "27 kg"),
+            ("Dimensions (L × W × H)", "865 × 376 × 201 mm"),
+        ],
+        "use_cases": ["Studio apartments", "Bedrooms", "Small offices", "Home studies", "Guest rooms"],
+    },
+    {
+        "slug": "dba-utc55", "model": "DBA-UTC55", "series": "UTC",
+        "catalog_url": "https://www.dba.sg/products/dba-utc55-ultra-thin",
+        "image": "ceiling-dba-utc55-1.jpg",
+        "image_alt": "ceiling-dba-utc55-2.jpg",
+        "tagline": "55 L/day for mid-size homes and small floors.",
+        "intro": "Sits between the studio-sized UTC20/UTC22 and the UTC68. 55 L/day and 600 CMH for mid-size homes, villas, and small commercial floors.",
+        "key_stats": [
+            ("Capacity", "55 L/day"),
+            ("Coverage", "800 – 1,000 sq ft"),
+            ("Noise", "46 dB(A)"),
+            ("Weight", "38 kg"),
+        ],
+        "specs": [
+            ("Dehumidifying Capacity (30°C 80% RH)", "55 L/day"),
+            ("Dehumidifying Capacity (26.7°C 60% RH)", "30 L/day"),
+            ("Cover Area", "800 – 1,000 sq ft"),
+            ("Airflow", "600 CMH"),
+            ("Sound Pressure Level (3 m)", "46 dB(A)"),
+            ("Static Pressure", "100 Pa"),
+            ("Rated Power", "700 W"),
+            ("Max. Power", "930 W"),
+            ("Voltage", "220–240V 50Hz"),
+            ("Drain Height", "1.4 m"),
+            ("Air Outlet/Inlet Flange", "⌀146 mm"),
+            ("Refrigerant", "R32 / 0.3 kg"),
+            ("Operating Temperature", "5 – 40°C"),
+            ("Weight", "38 kg"),
+            ("Dimensions (L × W × H)", "970 × 436 × 238 mm"),
+        ],
+        "use_cases": ["Mid-size homes", "Villas", "Small commercial floors", "2–3 bedroom apartments", "Boutique offices"],
+    },
+    {
         "slug": "dba-utc68", "model": "DBA-UTC68", "series": "UTC",
+        "catalog_url": "https://www.dba.sg/products/dba-utc68-ultra-thin-ceiling-dehumidifier",
         "image": "ceiling-dba-utc68-1.jpg",
         "image_alt": "ceiling-dba-utc68-2.jpg",
         "tagline": "Whole-floor humidity from one ceiling unit.",
@@ -317,7 +383,7 @@ PRODUCTS = [
             ("Rated Power", "880 W"),
             ("Max. Power", "1,250 W"),
             ("Voltage", "220–240V 50Hz"),
-            ("Drain Height", "1.8 m"),
+            ("Drain Height", "1.4 m"),
             ("Air Outlet/Inlet Flange", "⌀146 mm"),
             ("Refrigerant", "R410A / 0.6 kg"),
             ("Operating Temperature", "5 – 40°C"),
@@ -328,6 +394,7 @@ PRODUCTS = [
     },
     {
         "slug": "dba-utc120", "model": "DBA-UTC120", "series": "UTC",
+        "catalog_url": "https://www.dba.sg/products/dba-utc120-ultra-thin-ceiling-dehumidifier",
         "image": "ceiling-dba-utc120-1.jpg",
         "image_alt": "ceiling-dba-utc120-2.jpg",
         "tagline": "120 L/day. Still under 32 cm tall.",
@@ -348,7 +415,7 @@ PRODUCTS = [
             ("Rated Power", "1,010 W"),
             ("Max. Power", "1,600 W"),
             ("Voltage", "220–240V 50Hz"),
-            ("Drain Height", "1.8 m"),
+            ("Drain Height", "1.4 m"),
             ("Air Outlet/Inlet Flange", "⌀196 mm × 2"),
             ("Refrigerant", "R410A / 0.9 kg"),
             ("Operating Temperature", "5 – 40°C"),
@@ -982,6 +1049,8 @@ def jsonld(product):
         "url": f"{SITE_URL}/{slug_to_path(product['slug'])}",
         "sku": product["model"],
     }
+    if product.get("catalog_url"):
+        data["sameAs"] = product["catalog_url"]
     if product.get("price_usd"):
         data["offers"] = {
             "@type": "Offer",
@@ -1147,7 +1216,7 @@ def render_product_page(product):
           {price_pill}
           <div class="ph-actions reveal">
             <a href="../index.html#quote" class="btn-pill">Request a quote</a>
-            <a href="https://dba.sg" target="_blank" rel="noopener" class="btn-text">View on DBA.sg ↗</a>
+            <a href="{product.get('catalog_url', 'https://dba.sg')}" target="_blank" rel="noopener" class="btn-text">View on DBA.sg ↗</a>
           </div>
         </div>
         <div class="ph-img reveal-img">
@@ -1179,7 +1248,7 @@ def render_product_page(product):
         <div class="ph-banner-text">
           <h2>Engineered by DBA.<br />Distributed by DryEaz.</h2>
           <p>Every {product['model']} is built to international standards by DBA Electric Pte. Ltd. — a humidity-control specialist with two decades of manufacturing experience.</p>
-          <a href="https://dba.sg" target="_blank" rel="noopener" class="btn-pill outline">Visit dba.sg ↗</a>
+          <a href="{product.get('catalog_url', 'https://dba.sg')}" target="_blank" rel="noopener" class="btn-pill outline">Visit dba.sg ↗</a>
         </div>
       </div>
     </div>

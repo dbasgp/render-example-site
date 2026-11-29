@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.dryeaz.sg/</loc><lastmod>2026-07-16</lastmod><priority>1.0</priority></url>
-  <url><loc>https://www.dryeaz.sg/blog/</loc><lastmod>2026-07-16</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.dryeaz.sg/blog/ceiling-dehumidifier-installation-guide.html</loc><lastmod>2026-07-16</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.dryeaz.sg/</loc><lastmod>2026-11-29</lastmod><priority>1.0</priority></url>
+  <url><loc>https://www.dryeaz.sg/blog/</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.dryeaz.sg/blog/ceiling-dehumidifier-installation-guide.html</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.dryeaz.sg/blog/dehumidifier-maintenance-schedule.html</loc><lastmod>2026-07-16</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.dryeaz.sg/blog/dehumidifier-vs-air-conditioner.html</loc><lastmod>2026-07-16</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.dryeaz.sg/blog/drainage-options-ceiling-dehumidifier.html</loc><lastmod>2026-07-16</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.dryeaz.sg/blog/ducting-design-ceiling-dehumidifier.html</loc><lastmod>2026-07-16</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.dryeaz.sg/blog/drainage-options-ceiling-dehumidifier.html</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.dryeaz.sg/blog/ducting-design-ceiling-dehumidifier.html</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.dryeaz.sg/blog/refrigerant-vs-desiccant.html</loc><lastmod>2026-07-16</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.dryeaz.sg/blog/sizing-ceiling-dehumidifier.html</loc><lastmod>2026-07-16</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.dryeaz.sg/blog/sizing-ceiling-dehumidifier.html</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.dryeaz.sg/products/dba-c150.html</loc><lastmod>2026-07-16</lastmod><priority>0.9</priority></url>
   <url><loc>https://www.dryeaz.sg/products/dba-dd210.html</loc><lastmod>2026-07-16</lastmod><priority>0.9</priority></url>
   <url><loc>https://www.dryeaz.sg/products/dba-dd550.html</loc><lastmod>2026-07-16</lastmod><priority>0.9</priority></url>
@@ -29,8 +29,10 @@
   <url><loc>https://www.dryeaz.sg/products/dba-hc400.html</loc><lastmod>2026-07-16</lastmod><priority>0.9</priority></url>
   <url><loc>https://www.dryeaz.sg/products/dba-hc550.html</loc><lastmod>2026-07-16</lastmod><priority>0.9</priority></url>
   <url><loc>https://www.dryeaz.sg/products/dba-hc68.html</loc><lastmod>2026-07-16</lastmod><priority>0.9</priority></url>
-  <url><loc>https://www.dryeaz.sg/products/dba-utc120.html</loc><lastmod>2026-07-16</lastmod><priority>0.9</priority></url>
-  <url><loc>https://www.dryeaz.sg/products/dba-utc20.html</loc><lastmod>2026-07-16</lastmod><priority>0.9</priority></url>
-  <url><loc>https://www.dryeaz.sg/products/dba-utc68.html</loc><lastmod>2026-07-16</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.dryeaz.sg/products/dba-utc120.html</loc><lastmod>2026-11-29</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.dryeaz.sg/products/dba-utc20.html</loc><lastmod>2026-11-29</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.dryeaz.sg/products/dba-utc22.html</loc><lastmod>2026-11-29</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.dryeaz.sg/products/dba-utc55.html</loc><lastmod>2026-11-29</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.dryeaz.sg/products/dba-utc68.html</loc><lastmod>2026-11-29</lastmod><priority>0.9</priority></url>
   <url><loc>https://www.dryeaz.sg/products/dba-x65.html</loc><lastmod>2026-07-16</lastmod><priority>0.9</priority></url>
 </urlset>
